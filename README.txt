@@ -3,5 +3,5 @@
 - GitHub
 
 ## Comandos
-- ls
-- cd
+- ls rama1
+- cd rama2
