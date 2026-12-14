@@ -4,4 +4,4 @@
 
 ## Comandos
 - ls rama1
-- cd rama2
+- cd 
