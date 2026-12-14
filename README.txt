@@ -1,6 +1,6 @@
 ## Tecnology
 - Git
-- Gtihub
+- GitHub
 
 ## Comandos
 - ls
